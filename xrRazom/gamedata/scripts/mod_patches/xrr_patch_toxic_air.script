@@ -15,5 +15,15 @@ function on_game_start()
     xrr_item_mdata.declare("filters")
     xrr_item_mdata.declare("tanks")
     xrr_item_mdata.declare("tank_cond")
-    xrr_item_mdata.declare("suit_tanks") -- other Toxic Air versions; v2 REDUX has none
+    -- Following are for Tibo's Toxic Air version; v2 REDUX has none
+    xrr_item_mdata.declare("suit_tanks") 
+    xrr_item_mdata.declare("dust_factor")
+    xrr_item_mdata.declare("dust_left")
+    xrr_item_mdata.declare("spike_phase")
+    xrr_item_mdata.declare("spike_rose")
+    xrr_item_mdata.declare("spike_msg_sent")
+    xrr_item_mdata.declare("spike_kind")
+    xrr_item_mdata.declare("spike_strength")
+    xrr_item_mdata.declare("spike_fade_left")
+    xrr_item_mdata.declare("spike_fade_total")
 end
